@@ -3,7 +3,10 @@ index_files = ["index.html"]
 include_fragments = true
 skip_missing = false
 timeout = 20
+max_retries = 5
+retry_wait_time = 1
 
 exclude = [
   '^https://(www\.)?reddit\.com/',
+  '^https://(www\.)?x\.com/',
 ]
