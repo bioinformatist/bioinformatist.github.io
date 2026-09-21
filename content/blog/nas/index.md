@@ -30,10 +30,8 @@ OMV安装完毕后，暂时不要在UI里更新系统。尽管安装过程可能
 
 虽然但是，如果添加了OMV-Extras的源，在界面中可以方便查看各种插件的安装状态，会提供一定的方便。还是鼓励装一下：
 
-> 涉及GayHub的资源，最好还是加个反代来用，这里我选了<https://kkgithub.com>
-
 ```bash
-wget -O - https://kkgithub.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | sed 's/github/kkgithub/g' | bash
+wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash
 ```
 
 这里装完就装完了，在国内就别指望用它来装Docker等等。
