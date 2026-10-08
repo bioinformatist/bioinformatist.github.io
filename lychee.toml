@@ -9,4 +9,6 @@ retry_wait_time = 1
 exclude = [
   '^https://(www\.)?reddit\.com/',
   '^https://(www\.)?x\.com/',
+  # The hospital's bare-domain TLS certificate has expired; recheck after renewal.
+  '^https://sysucc\.org\.cn/$',
 ]
