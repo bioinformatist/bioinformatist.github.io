@@ -23,6 +23,7 @@ social_media_card = "projects/investment-education-card.png"
 
 ## 已发布文章
 
+- 2026-11-06 · 花开堪折直须折：你的 Codex 重置卡究竟该怎样用：[X Article](https://x.com/ysun1993/status/2118285206277038462) / [微信公众号](https://mp.weixin.qq.com/s/OkF_MP7_ybjA6CNgcrK38g)
 - 2026-07-31 · 我为什么不建议你买存储：[X Article](https://x.com/ysun1993/status/2083114676502888666?s=20) / [微信公众号](https://mp.weixin.qq.com/s/dh7L-2oOUO2ZAjo-GTjnPw)
 - 2026-07-28 · 交易越多，输得越多？先把数学期望讲清楚：[X Article](https://x.com/ysun1993/status/2082011780910616868?s=20) / [微信公众号](https://mp.weixin.qq.com/s/7cL0MyWyTgslluT-3RHuIA?scene=1)
 - 2026-07-08 · 为什么黄金不适合大笔梭哈？：[X Article](https://x.com/ysun1993/status/2074791646420688921) / [微信公众号](https://mp.weixin.qq.com/s/HSgQgcMLMWJbUMiB2Y5_hQ)

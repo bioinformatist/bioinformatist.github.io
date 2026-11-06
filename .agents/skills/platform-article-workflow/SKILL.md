@@ -6,8 +6,9 @@ description: Draft, revise, verify, preview, and archive long-form platform arti
 # Platform Article Workflow
 
 Develop one canonical Markdown source into a rigorous, readable article and a
-low-friction X/WeChat handoff. Follow the repository-level platform and safety
-contracts in `AGENTS.md`; this skill owns the editorial sequence.
+low-friction X/WeChat handoff. Follow the editorial principles and platform
+contracts in the repository root's `AGENTS.md`; this skill owns editing steps
+and review criteria.
 
 ## Establish The Task
 
@@ -21,35 +22,42 @@ Before editing:
   published articles.
 - Inspect the current diff. Treat the user's latest manual edits as
   authoritative.
+- Use available manual revisions and published passages to identify the
+  author's rhythm, humor, and degree of certainty. Carry those choices into
+  the edit without turning individual jokes or phrases into a template.
 - Recover the target reader, the article's one-sentence claim, and its role in
-  the surrounding series.
-- Preserve supplied facts, personal stories, screenshots, humor, intentional
-  line breaks, and argument-bearing emphasis.
+  the surrounding series. Reconcile earlier outlines with the latest user
+  decisions before treating an old requirement as current.
+- Preserve supplied facts, screenshots, intentional line breaks, and
+  argument-bearing emphasis. Distinguish stories intended for the article
+  from personal background shared to guide the editor.
 
-After the user says they have completed a final edit, make only requested or
-strictly necessary corrections. Do not restart a broad rewrite without asking.
+Apply the root instructions' final-edit boundary to the scope of this revision.
 
 ## Build The Argument
 
 Before drafting prose, create or audit a compact argument map that records the
-central claim, reader assumptions, and, for every section, its job, evidence
-type, transition, and visual purpose. Then:
+central claim, reader assumptions, and, for every section, the question it
+answers, the understanding or choice it changes, its evidence, and any visual
+purpose. Keep this brief; no separate document is required. Then:
 
-1. Give every section one distinct job.
-2. Introduce concepts, notation, and data definitions before formulas or
-   evidence that use them.
-3. Pair technical material with an intuitive example, table, or explanatory
-   image when that materially reduces reader effort.
-4. Remove repeated conclusions, defensive meta-commentary, generic summaries,
-   and rebuttals that do not advance the article.
-5. Add explicit transitions when the article changes abstraction level or
-   introduces the next article in a series.
+1. Establish the situation and central question in the opening. If a summary
+   is useful, distinguish its purpose from the opening and final judgment.
+2. Choose examples that make the section's question easier to answer. Explain
+   how the example maps back to the real situation and where the analogy ends.
+3. Introduce concepts, notation, and data definitions before using them. For
+   each formula or numerical example, identify the insight it adds and weigh
+   that benefit against the effort needed to understand its assumptions.
+4. Follow the reader's reasoning when joining or separating sections. Add a
+   transition where the connection needs explanation. When the scope changes,
+   reassess earlier formulas and assets against the new argument; preserve
+   useful reasoning for another article when appropriate.
+5. Read each section through and answer its opening question using only what
+   it established. If the answer remains unclear, revise the explanation or
+   reconsider the section before polishing its wording or producing assets.
 
 Keep author/editor clarification out of reader-facing prose unless readers
 need that context to understand or evaluate the argument.
-
-Prefer a hard claim followed by its mechanism and evidence. Do not dilute the
-author's judgment merely to sound neutral.
 
 ## Audit Technical Claims
 
@@ -68,29 +76,40 @@ For mathematical or finance-heavy articles:
   geometric or log growth, path dependence, drawdown, and ruin risk distinct.
 - Check arithmetic independently and test boundary cases before simplifying
   the explanation.
+- Check what the quantities mean as well as whether the arithmetic works.
+  Distinguish assumed inputs from measured ones and identify what the result
+  supports outside the example. When a real-world numerical estimate cannot be
+  justified, explain how observable costs, constraints, or consequences change
+  the choice.
 - Do not generalize from one strategy, asset, sample path, or market regime
   beyond the stated assumptions.
-- Use a visual only when it teaches the mechanism or geometric meaning; a
-  formula remains supporting evidence rather than the sole explanation.
 
 ## Edit The Prose
 
-Keep the language direct and specific. Preserve the user's concrete nouns,
-colloquial phrasing, jokes, and deliberate sharpness when they carry meaning.
+Compare the revision with the voice references selected at the start. Check
+that edits preserve concrete stakes, sentence rhythm, and the author's
+judgment while keeping qualifications that affect its validity.
+
+Read the opening, any summary, section endings, and conclusion together. Cut
+repeated claims and retellings of screenshots unless they add interpretation.
+Retain transitions that connect ideas and details that make the situation
+recognizable, even when they make the article longer. Check that the conclusion
+delivers the intended judgment rather than weakening it into generic balance.
 
 Use `**bold**` for central claims, `*italics*` for caveats or tonal asides, and
 `~~strikethrough~~` only for deliberate rhetorical correction. Avoid emphasis
 spam.
 
 Once structure and correctness are stable, use the installed `stop-slop` skill
-for a final pass when available. Reject changes that erase the author's voice,
-repeat the thesis, add generic scene-setting, or replace precise claims with
-vague abstractions.
+for a final pass when available. Evaluate its suggestions against the sentence's
+purpose and the author's voice; repeated wording or a familiar transition alone
+is not a reason to remove it.
 
 ## Manage Evidence And Assets
 
 - Generate assets only after the article structure and data definitions are
-  stable.
+  stable. Before drawing each teaching figure, identify the relationship it
+  explains and how the composition will show it.
 - Keep source images and generated assets beside the article source.
 - Preserve original screenshots. Crop or reframe only for a stated readability
   or platform constraint, and keep the original.
@@ -98,7 +117,11 @@ vague abstractions.
   recording its prompt or reproducible processing notes.
 - For data charts, record the source, baseline, calculation, and transformations
   in the sidecar. Label non-data explanatory images as schematics.
-- Prefer argument-bearing diagrams over decoration.
+- Inspect teaching figures at their intended mobile display width. Check that
+  comparisons and branch directions are clear, labels remain readable, and
+  the reader can find necessary assumptions in the figure or adjacent prose.
+  If understanding still depends on reading paragraphs inside boxes, redesign
+  the figure or keep the explanation as prose.
 - Use a `-x` variant only when X needs different framing; keep the canonical
   image for review and WeChat.
 - Prepare a 5:2 X cover and a distinct `x_caption` before publication handoff.

@@ -23,11 +23,17 @@
 
 ## Platform Articles
 
-- Use `$platform-article-workflow` for substantial platform-article planning, drafting, structural revision, mathematical or technical review, publication handoff, and post-publication archiving. This file owns repository and platform-transfer contracts; the skill owns the editorial sequence.
+- Write rigorously for ordinary readers and experts alike. Organize each section around a reader's question and a useful change in understanding or choice; connect its conclusion back to the real situation. Use concrete scenes and necessary reasoning before formal notation.
+- Distinguish mechanism explanations, illustrative models, and real-world predictions. Include numbers and formulas when they teach a needed insight, with their inputs and assumptions clear. Where real-world estimates lack credible numerical inputs, compare observable consequences and conditions. Retain assumptions and authoritative references that affect the conclusion.
+- Use the author's manually finalized and published prose as the voice reference, including rhythm, humor, and strength of judgment. Edit sentences by their contribution, not length or a phrase blacklist; preserve grounded opinions and necessary exceptions. Personal background supplied for editorial context belongs in the article only when intended for publication.
+- Give the opening, optional summary, and conclusion distinct jobs. Let section boundaries follow the argument: combine related explanations and consider a separate article for material that needs its own explanatory sequence. Each retained passage should add information or advance the reader's understanding.
+
+- Use `$platform-article-workflow` for substantial platform-article planning, drafting, structural revision, mathematical or technical review, publication handoff, and post-publication archiving. This file owns editorial principles and repository/platform-transfer contracts; the skill owns editing steps and review criteria.
 - Treat the user's latest manual article edits as authoritative. After the user says they have completed a final edit, do not broadly rewrite the article unless explicitly asked.
 - Publication previews may be started automatically when an article is ready for review. Creating or updating a WeChat draft, publishing externally, committing, or pushing requires an explicit user request.
 - Keep X Article and WeChat long-form sources under `src/content/platformArticles/<slug>/index.md`.
 - Put article-local images and other source assets in the same `<slug>/` directory or its subdirectories.
+- Give each teaching figure one explanatory task and use scenes, actions, positions, comparisons, or branches to make the relationship easier to understand than equivalent prose. Keep labels short; place explanations in prose or captions, with essential interpretive assumptions visible in the figure or adjacent text. Let covers communicate through imagery rather than text panels.
 - For every generated image, keep a same-basename Markdown sidecar with the prompt and generation notes next to the image, for example `cover.png` and `cover.md`.
 - Platform article sources are not rendered into the public Zola site; use `nix develop -c npm run export:platform` to generate copy/paste packages.
 - Do not run `npm run export:platform`, `npm run wechat:draft -- <slug>`, `npm run wechat:handoff -- <slug>`, or `npm run wechat:handoff:reuse -- <slug>` concurrently; they rewrite `platform-exports`.
