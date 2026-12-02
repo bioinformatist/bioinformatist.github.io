@@ -1,0 +1,19 @@
+{
+  "retrieved_date": "2026-11-09",
+  "unit": "GW",
+  "buildout": {
+    "estimate_date": "2026-11-01",
+    "delivery_year": 2027,
+    "scope": "SemiAnalysis top 20 US states",
+    "expected_capacity": 33.8,
+    "under_construction_share_approx": 0.75,
+    "source": "https://newsletter.semianalysis.com/p/the-datacenter-backlash-goes-bipartisan"
+  },
+  "local_moratoriums": {
+    "estimate_date": "2026-09-15",
+    "scope": "Capacity inside local moratorium boundaries; excludes New York state order",
+    "exposed_capacity_approx": 20,
+    "delayed_capacity": 1.525,
+    "source": "https://newsletter.semianalysis.com/p/everyone-says-datacenter-moratoriums"
+  }
+}

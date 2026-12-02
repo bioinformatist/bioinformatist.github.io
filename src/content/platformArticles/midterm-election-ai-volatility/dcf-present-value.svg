@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="730" viewBox="0 0 1000 730">
+<title>同样的未来收入，今天值多少钱？</title>
+<desc>十年末预计收到100元，中间没有其他现金流。要求年回报10%时，现值约38.6元；要求年回报8%时，现值约46.3元，增加约20%。</desc>
+<style>
+  text { font-family: "Noto Sans CJK SC", sans-serif; text-anchor: middle; }
+  .amount { font-size: 50px; font-weight: 700; }
+  .rate { font-size: 36px; font-weight: 600; fill: #253e35; }
+  .small { font-size: 32px; fill: #5d675e; }
+</style>
+<rect width="1000" height="730" fill="#faf7ef"/>
+<text x="500" y="66" font-size="43" font-weight="700" fill="#253e35">同样的未来收入，今天值多少钱？</text>
+<text x="195" y="137" font-size="38" fill="#253e35">今天</text>
+<text x="820" y="137" font-size="38" fill="#253e35">10 年后</text>
+
+  <rect x="40" y="165" width="920" height="185" rx="20" fill="#f1e6d9"/>
+  <rect x="70" y="210" width="250" height="95" rx="12" fill="#a85b35"/>
+  <text x="195" y="275" class="amount" fill="#fff">38.6 元</text>
+  <text x="510" y="233" class="rate">年回报要求 10%</text>
+  <path d="M675 274H355M369 260L355 274L369 288" fill="none" stroke="#a85b35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="510" y="327" class="small">折算到今天</text>
+  <rect x="710" y="210" width="220" height="95" rx="12" fill="#fff" stroke="#b1b7aa" stroke-width="2"/>
+  <text x="820" y="275" class="amount" fill="#253e35">100 元</text>
+  <rect x="40" y="390" width="920" height="185" rx="20" fill="#e5eee7"/>
+  <rect x="70" y="435" width="250" height="95" rx="12" fill="#286755"/>
+  <text x="195" y="500" class="amount" fill="#fff">46.3 元</text>
+  <text x="510" y="458" class="rate">年回报要求 8%</text>
+  <path d="M675 499H355M369 485L355 499L369 513" fill="none" stroke="#286755" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="510" y="552" class="small">折算到今天</text>
+  <rect x="710" y="435" width="220" height="95" rx="12" fill="#fff" stroke="#b1b7aa" stroke-width="2"/>
+  <text x="820" y="500" class="amount" fill="#253e35">100 元</text>
+<text x="500" y="630" font-size="38" font-weight="700" fill="#286755">回报要求降低，今天可多付约 20%</text>
+<text x="500" y="687" class="small">假设示例 · 中间无其他现金流 · 按年复利</text>
+</svg>

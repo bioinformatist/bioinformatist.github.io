@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1300" viewBox="0 0 720 1300">
+<title>从选前风险到选后卖盘</title>
+<desc>六节点竖版时间线，按日期排列九月监管背景、十一月一日竞选主张、三日选举、四日上涨、五日AI股下跌与六日亚洲部分客户追保报道。节点等距，不表示事件之间存在逐一因果关系。</desc>
+<style>text { font-family: "Noto Sans CJK SC", sans-serif; }</style>
+<rect width="720" height="1300" fill="#faf7ef"/>
+<text x="40" y="70" font-size="46" font-weight="700" fill="#253e35">从选前风险到选后卖盘</text>
+<text x="42" y="118" font-size="29" fill="#596454">2026 年 · 风险早已出现，选举改变分量</text>
+<path d="M81 215V400" stroke="#bcc1b5" stroke-width="5" stroke-dasharray="8 9"/>
+<path d="M81 400V1140" stroke="#bcc1b5" stroke-width="5"/>
+
+
+  <circle cx="81" cy="215" r="12" fill="#70796e" stroke="#faf7ef" stroke-width="5"/>
+  <text x="127" y="186" font-size="29" fill="#70796e">9 月 · 选前背景</text>
+  <text x="127" y="237" font-size="40" font-weight="700" fill="#253e35">监管压力已经出现</text>
+  <text x="127" y="281" font-size="30" fill="#596454">联邦立法主张 / 德州许可暂停</text>
+
+  <circle cx="81" cy="400" r="12" fill="#70796e" stroke="#faf7ef" stroke-width="5"/>
+  <text x="127" y="371" font-size="29" fill="#70796e">11 月 1 日 · 竞选表态</text>
+  <text x="127" y="422" font-size="40" font-weight="700" fill="#253e35">提出暂停新许可</text>
+  <text x="127" y="466" font-size="30" fill="#596454">Hinojosa：不停止在建项目</text>
+  <rect x="36" y="521" width="648" height="148" rx="18" fill="#f1e6d9"/>
+  <circle cx="81" cy="585" r="17" fill="#a85b35" stroke="#faf7ef" stroke-width="5"/>
+  <text x="127" y="556" font-size="29" fill="#a85b35">11 月 3 日 · 选举</text>
+  <text x="127" y="607" font-size="40" font-weight="700" fill="#253e35">政治格局改变</text>
+  <text x="127" y="651" font-size="30" fill="#596454">民主党赢得国会两院及德州州长</text>
+
+  <circle cx="81" cy="770" r="12" fill="#286755" stroke="#faf7ef" stroke-width="5"/>
+  <text x="127" y="741" font-size="29" fill="#286755">11 月 4 日 · 美股</text>
+  <text x="127" y="792" font-size="40" font-weight="700" fill="#253e35">股市先涨</text>
+  <text x="127" y="836" font-size="30" fill="#596454">市场看重政治制衡的好处</text>
+
+  <circle cx="81" cy="955" r="12" fill="#a85b35" stroke="#faf7ef" stroke-width="5"/>
+  <text x="127" y="926" font-size="29" fill="#a85b35">11 月 5 日 · 美股</text>
+  <text x="127" y="977" font-size="40" font-weight="700" fill="#253e35">AI 股领跌</text>
+  <text x="127" y="1021" font-size="30" fill="#596454">财报压力与扩张担忧叠加</text>
+
+  <circle cx="81" cy="1140" r="12" fill="#a85b35" stroke="#faf7ef" stroke-width="5"/>
+  <text x="127" y="1111" font-size="29" fill="#a85b35">11 月 6 日 · 亚洲报道</text>
+  <text x="127" y="1162" font-size="40" font-weight="700" fill="#253e35">部分客户收到追保通知</text>
+  <text x="127" y="1206" font-size="30" fill="#596454">前一天的跌势传到融资账户</text>
+<path d="M40 1231H680" stroke="#d7dbce" stroke-width="2"/>
+<text x="40" y="1273" font-size="26" fill="#596454">日期口径、来源与分析说明见图注及正文</text>
+</svg>
