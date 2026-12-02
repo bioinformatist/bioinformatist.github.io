@@ -33,6 +33,14 @@ channels: ["x-article", "wechat"]
 status: "draft"
 ---
 
+# Heading
+
+## Subheading
+
+### Third-level *heading*
+
+#### Fourth-level heading
+
 概率是 $p = 0.5$。
 
 [上一篇文章](../previous/index.md)
@@ -85,6 +93,16 @@ Previous article.
     const wechatHtml = readFileSync(path.join(outputDir, "wechat.html"), "utf8");
     const publishHtml = articleContents(xHtml, "publishArticle");
     const reviewHtml = articleContents(xHtml, "reviewArticle");
+
+    for (const html of [publishHtml, reviewHtml]) {
+      assert.match(html, /<h1>Heading<\/h1>/);
+      assert.match(html, /<h2>Subheading<\/h2>/);
+      assert.match(html, /<p><strong>Third-level <em>heading<\/em><\/strong><\/p>/);
+      assert.match(html, /<p><strong>Fourth-level heading<\/strong><\/p>/);
+      assert.doesNotMatch(html, /<h[3-6]\b/);
+    }
+    assert.match(wechatHtml, /<h3[^>]*>Third-level <em[^>]*>heading<\/em><\/h3>/);
+    assert.match(wechatHtml, /<h3[^>]*>Fourth-level heading<\/h3>/);
 
     assert.match(xHtml, /data-preview-mode="publish"/);
     assert.match(xHtml, /data-preview-mode="review"/);

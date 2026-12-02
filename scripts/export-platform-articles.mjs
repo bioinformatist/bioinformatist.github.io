@@ -244,7 +244,12 @@ function markdownToWechatHtml(markdown, options = {}) {
     const heading = line.match(/^(#{1,4})\s+(.+)$/);
     if (heading) {
       const level = Math.min(heading[1].length, 3);
-      html.push(`<h${level}${wechatStyle(options, `h${level}`)}>${renderInline(heading[2], options)}</h${level}>`);
+      const content = renderInline(heading[2], options);
+      html.push(
+        options.renderHeading
+          ? options.renderHeading(level, content)
+          : `<h${level}${wechatStyle(options, `h${level}`)}>${content}</h${level}>`,
+      );
       i += 1;
       continue;
     }
@@ -390,9 +395,14 @@ function markdownInsertItems(markdown) {
   return items;
 }
 
+function renderXHeading(level, content) {
+  return level >= 3 ? `<p><strong>${content}</strong></p>` : `<h${level}>${content}</h${level}>`;
+}
+
 function markdownToXArticleBodyHtml(markdown, renderInlineMath) {
   return markdownToWechatHtml(markdown, {
     renderInlineMath,
+    renderHeading: renderXHeading,
     renderCodeBlock: (_code, language, index) => {
       const detail = language ? `用 X Article 的 Insert 功能插入 ${language} 代码块` : "用 X Article 的 Insert 功能插入代码块";
       return renderXPlaceholder(`代码块 ${index}`, detail);
@@ -407,6 +417,7 @@ function markdownToXArticleBodyHtml(markdown, renderInlineMath) {
 function markdownToReviewBodyHtml(markdown, { renderInlineMath, displayMathSvgByIndex }) {
   return markdownToWechatHtml(markdown, {
     renderInlineMath,
+    renderHeading: renderXHeading,
     renderCodeBlock: (code, language) => {
       const languageClass = language ? ` class="language-${escapeAttribute(language)}"` : "";
       return `<pre><code${languageClass}>${escapeHtml(code)}</code></pre>`;
