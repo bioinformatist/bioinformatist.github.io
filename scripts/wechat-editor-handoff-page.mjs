@@ -194,8 +194,9 @@ export function renderWechatEditorHandoff({
     }
   </style>
 </head>
-<body>
-  <header class="toolbar">
+<body id="app">
+  <!-- COSE recognizes self-hosted editors by #app, #editor, and #preview #output. -->
+  <header class="toolbar" id="editor">
     <div class="toolbar-inner">
       <div>
         <h1 id="articleTitle"></h1>
@@ -210,8 +211,8 @@ export function renderWechatEditorHandoff({
     </div>
   </header>
 
-  <main class="workspace">
-    <article class="paper" id="articlePreview"></article>
+  <main class="workspace" id="preview">
+    <article class="paper" id="output"></article>
     <aside class="meta">
       <h2>发布信息</h2>
       <dl>
@@ -246,7 +247,7 @@ export function renderWechatEditorHandoff({
       ? "已上传到素材库，请在公众号后台选用。"
       : "尚未上传到素材库。";
     document.getElementById("coverPreview").src = payload.cover;
-    document.getElementById("articlePreview").innerHTML = payload.previewContent;
+    document.getElementById("output").innerHTML = payload.previewContent;
 
     function setStatus(message, state = "") {
       statusText.textContent = message;

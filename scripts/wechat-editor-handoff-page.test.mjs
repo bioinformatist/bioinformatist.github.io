@@ -97,6 +97,8 @@ test("renders a COSE handoff page without exposing article HTML as executable ma
   assert.doesNotMatch(html, /标题 <\/script>/);
   assert.doesNotMatch(html, /<script>bad\(\)<\/script>/);
   assert.match(html, /window\.\$cose\.addTask/);
+  // COSE injects its bridge on self-hosted pages with this editor structure.
+  assert.match(html, /<body id="app">[\s\S]*?<header[^>]*id="editor"[\s\S]*?<main[^>]*id="preview">\s*<article[^>]*id="output"/);
   assert.match(html, /async function waitForCose/);
   assert.match(html, /while \(!window\.\$cose && Date\.now\(\) < deadline\)/);
   assert.match(html, /正在等待 COSE 扩展注入/);
